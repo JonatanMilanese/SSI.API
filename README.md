@@ -208,32 +208,6 @@ Tablas principales:
 6. Ejecutar la API.
 7. Abrir Swagger desde la URL local indicada por Visual Studio.
 
-## Configuración y secretos
-
-No deben publicarse credenciales reales dentro del repositorio.
-
-Antes de subir el proyecto a GitHub:
-
-- reemplazar la contraseña SQL por un valor de ejemplo;
-- reemplazar `Jwt:Key` por un valor de ejemplo;
-- utilizar variables de entorno o secretos locales;
-- no subir archivos con credenciales de Somee.
-
-Ejemplo seguro:
-
-```json
-{
-  "ConnectionStrings": {
-    "DefaultConnection": "Server=SERVIDOR;Database=BASE;User Id=USUARIO;Password=CLAVE;TrustServerCertificate=True"
-  },
-  "Jwt": {
-    "Key": "CLAVE-JWT-DE-EJEMPLO",
-    "Issuer": "SSI.API",
-    "Audience": "SSI.PAM",
-    "DurationInMinutes": 60
-  }
-}
-```
 
 ## Publicación
 
