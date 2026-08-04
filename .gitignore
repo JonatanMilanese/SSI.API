@@ -1,0 +1,68 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+Publish/
+Publicacion*/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets and development configuration
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# SQL / database backups
+*.bak
+*.bacpac
+*.mdf
+*.ldf
+
+# Publish/FTP temporary files
+*.pubxml.user
+Properties/PublishProfiles/*.pubxml.user
+
+# Perfiles locales de publicación
+Properties/PublishProfiles/
